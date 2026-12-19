@@ -1,3 +1,5 @@
+<img width="1344" height="756" alt="evidencia_viva_banner_github" src="https://github.com/user-attachments/assets/5195dfa9-86d4-482b-8b46-6a821954b48d" />
+
 # Evidencia Viva: metales en el agua y las verduras de Santiago
 
 **Guía ciudadana. Borrador abierto, versión 0.3 — 19 de diciembre de 2026.**
