@@ -375,7 +375,9 @@ flowchart LR
 
 - Firma **a título personal**. No representa a ninguna institución, universidad, empresa ni servicio público.
 - Esta versión es **preliminar**. Está pensada como punto de partida para que colegas del Colegio Médico y de la Escuela de Salud Pública la revisen, la corrijan y la tomen a su cargo.
-- **Intereses declarados:** `Director de Polimatica SpA, Consultora de Ingenieria DeepTech. El primer push de este repo es fruto de informacion recabada y pulida luego de busqueda activa de evidencia para decidir que agua o alimentos deberia consumir la familia y amigos, con la ayuda de modelos IA de Frontera y fuentes de evidencia medica de alta credibilidad (OpenEvidence.com)`.
+- **Intereses declarados:** `Director de [Polimatica SpA](https://polimatica.online), Consultora de Ingenieria DeepTech. El primer push de este repo es fruto de informacion recabada y pulida luego de busqueda activa de evidencia para decidir que agua o alimentos deberia consumir la familia y amigos, con la ayuda de modelos IA de Frontera y fuentes de evidencia medica de alta credibilidad (OpenEvidence.com)`.
 - Esta guía **no es consejo médico para tu caso particular**, y no reemplaza a la autoridad sanitaria.
 
-**¿Quieres colaborar?** Abre un tema en [github.com/fdovila/Evidencia_Viva/issues](https://github.com/fdovila/Evidencia_Viva/issues) o escribe a `[correo de contacto]`. Se buscan: un revisor clínico, un revisor de salud pública o toxicología, y laboratorios dispuestos a medir.
+**¿Quieres colaborar?** Abre un tema en [github.com/fdovila/Evidencia_Viva/issues](https://github.com/fdovila/Evidencia_Viva/issues) o escribe a `favila@uc.cl`. Se buscan: un revisor clínico, un revisor de salud pública o toxicología, un revisor Ing. Quimico, un revisor Ing. Hidraulico/Obras Civiles y laboratorios universitarios dispuestos a medir. 
+
+Este repositorio es "hermano" de ["Ceniza"](https://github.com/fdovila/ceniza), otro repositorio que propone de forma accionable metodos y logistica para que se active una red de ciencia ciudadana para medir metales pesados en agua y alimentos de manera frugal pero precisa para gatillar mediciones por laboratorios certificados ante la autoridad ambiental. 
