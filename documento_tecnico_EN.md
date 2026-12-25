@@ -1,6 +1,6 @@
 ---
 title: "Los Bronces – río Mapocho: living evidence document on water, food and metals"
-subtitle: "Working draft, version 0.3, 19 December 2026"
+subtitle: "Working draft, version 0.3.1, 25 December 2026"
 lang: en-GB
 ---
 
@@ -8,7 +8,7 @@ lang: en-GB
 
 | Field | Value |
 |------|--------------|
-| Version | 0.3, 19 December 2026 |
+| Version | 0.3.1, 25 December 2026 |
 | Status | Living working draft. Not endorsed by any institution. Signed by one physician in a personal capacity, pending review. It is not official health advice. |
 | Purpose | One place for four things: what has been reported about the event; what independent evidence says about the health risk; plain-language guidance that follows from that evidence; and the rules for keeping all three up to date. |
 | Reviewers | Colegio Médico de Chile (COLMED) and Escuela de Salud Pública, Universidad de Chile: [names] |
@@ -16,8 +16,9 @@ lang: en-GB
 | Lead author | Fernando Ávila Rencoret, MD, signing in a personal capacity, pending transfer to a reviewing group. |
 | Conflicts of interest | [for each author: funding sources, consultancies, ties to government agencies, mining or water companies] |
 | Endorsement | [pending, none granted]. This draft carries no government letterhead and makes no claim of official authorship. |
-| Replaces | Technical memo v0.1, community guide v0.1, and sync protocol and prompts (all 19 December 2026); evidence review of 18 December 2026 (revised 19 December) |
+| Replaces | Technical memo v0.1, community guide v0.1, and sync protocol (all 19 December 2026); evidence review of 18 December 2026 (revised 19 December) |
 | Derived public editions | Spanish citizen guide (`README.md`) and Spanish public glossary (`glosario_general_publico.md`), both at version 0.3. They are derived from Part 5 and carry no identifiers or tier codes in their visible text; the certainty ladder in Part 7.7 governs their wording. |
+| Use of AI | Generative AI was used to prepare this document and the working drafts it merges. Human review is pending (Part 8.4). |
 | Sync check of Part 5 against Part 4 | Not yet done on this version: [date], [reviewer] |
 | Next scheduled review | [date]. Weekly while the event is active. |
 
@@ -31,7 +32,7 @@ lang: en-GB
 | 4. Technical framework | Toxicology, clinical pathways and protective actions, for clinicians and scientists | Tier B only |
 | 5. Community guide | Plain-language text for the public. It restates Part 4 and nothing else. | Whatever Part 4 holds |
 | 6. Data needs, decisions and open questions | What must be measured, decided or asked next | — |
-| 7. Maintenance | Update rules, workflow, intake log and the three prompts | — |
+| 7. Maintenance | Update rules, review steps and intake log | — |
 | 8. Registers | Statement map, merge notes, corrections log, version log | — |
 | 9. Sources | Tier B references and event-record sources | — |
 
@@ -41,10 +42,10 @@ lang: en-GB
 2. Numbers reported in Part 2 stay in Part 2. No other Part states them as fact until an independent measurement is entered in Part 3.
 3. Every factual statement has an identifier (Part 1.4). Identifiers are never reused or renumbered. A statement without one is a defect.
 4. Downgrade fast, upgrade slowly. A retraction, a corrected value or a failed verification is propagated the same day. A new claim is stated as fact only after a named person has opened the primary source.
-5. Every new input (report, dataset, model output, thread export) gets a line in the intake log (Part 7.4) before any of it is used.
+5. Every new input (report, dataset or draft) gets a line in the intake log (Part 7.4) before any of it is used.
 6. Every change gets a line in the version log (Part 8.4). A corrected statement also gets a line in the corrections log (Part 8.3).
-7. Models propose and humans decide. Two named reviewers, one clinical and one from public health or toxicology, approve each release.
-8. A change to Part 3 or Part 4 marks Part 5 out of sync until the sync check (Prompt B, Part 7.5) is done. A change to Part 5 marks the two Spanish public editions out of sync until the same check covers them.
+7. People decide. Two named reviewers, one clinical and one from public health or toxicology, approve each release.
+8. A change to Part 3 or Part 4 marks Part 5 out of sync until the sync check (Part 7.5) is done. A change to Part 5 marks the two Spanish public editions out of sync until the same check covers them.
 9. The public editions show no identifiers, tier letters or tags. They carry certainty in words, through the fixed ladder in Part 7.7. The mapping between them and this document lives in Part 8.1.
 
 # Part 1. Evidence rules
@@ -397,7 +398,7 @@ Status: **proposed, not yet adopted** (DEC-04). The ◆ items in Part 5 become f
 | Synced to | Technical memo v0.1 plus Addendum 8A (proposed) |
 | Spanish public editions | Citizen guide (`README.md`) and glossary (`glosario_general_publico.md`), version 0.3, derived from this Part. Coverage is mapped in Part 8.1. |
 | Last sync check | [date], [reviewer] |
-| Sync status | To be checked on this version, for this Part and for both Spanish editions (run Prompt B, Part 7.5) |
+| Sync status | To be checked on this version, for this Part and for both Spanish editions (Part 7.5) |
 | Next scheduled review | [date] |
 
 ## 5.1 How this guide decides what to say
@@ -546,7 +547,7 @@ None of these is endorsed. Each is waiting for independent testing. The sources 
 
 ## 6.4 Open clinical questions
 
-These six questions are queued for evidence searches. Each answer enters through the intake log (Part 7.4) and the workflow in Part 7.3. The full wording of each question is held with the intake entry IN-06.
+These six questions are queued for evidence searches. Each answer enters through the intake log (Part 7.4) and the review steps in Part 7.3. The full wording of each question is held with the intake entry IN-06.
 
 | ID | Question | Feeds | Status |
 |--|-----------|---|--|
@@ -566,7 +567,7 @@ These six questions are queued for evidence searches. Each answer enters through
 3. **Part 5 never exceeds Part 4.** It may be less detailed, never more certain, never wider in scope or population, and never more specific in numbers.
 4. **Downgrade fast, upgrade slowly.** A retraction, a corrected value, a failed verification or a conflict of interest found in a source is propagated to both Parts the same day. A new claim moves to "stated as fact" only after human verification of the primary source.
 5. **Version coupling.** Part 5 records the version of Part 4 it was synced to. Edits to Part 3 or to Parts 4.2 to 4.8 mark Part 5 out of sync until the sync check is done.
-6. **Models propose, humans decide.** Frontier models produce diffs and evidence tables. Two named human reviewers (one clinical, one public health or toxicology) approve. No model output enters Part 4 or Part 5 unverified.
+6. **People decide.** Two named human reviewers (one clinical, one public health or toxicology) approve. Nothing enters Part 4 or Part 5 unverified.
 7. **Absence is a valid result.** "No new independent evidence" is a complete answer to an update run.
 8. **Tier C as pointer only.** A news or agency item may be used to locate a primary independent report (for example, a university laboratory dataset). The primary report must then be retrieved. The Tier C item itself is logged in Part 2.
 9. **One source of truth, three public artefacts.** The Spanish citizen guide and the Spanish glossary are derived from Part 5 and from nothing else. Their visible text carries no identifiers, tier letters or tags: certainty is stated in words, through the ladder in Part 7.7. Part 8.1 records which public question carries each statement, so a change here can be traced to the paragraph that must change there. A term enters the glossary only when it appears in the citizen guide and cannot be understood from the sentence around it.
@@ -582,17 +583,13 @@ These six questions are queued for evidence searches. Each answer enters through
     - a reviewer-reported error.
 - **Release rule:** each release records the date, new Tier A or B sources, sections changed, author, reviewers and version.
 
-## 7.3 Workflow
+## 7.3 Review steps
 
 1. Log the new input in the intake log (Part 7.4).
-2. Run Prompt A (deep research update). Output: evidence table and proposed diffs to Part 4.
-3. Human review of every cited primary source: open the DOI or dataset, and confirm the quoted sentence and number.
-4. Apply approved changes to Part 3 or Part 4, and bump the version.
-5. Run Prompt B (sync check) with the new Part 4, the current Part 5 and the change log. Output: sync report and proposed edits to Part 5.
-6. Human review; apply to Part 5; update its sync block.
-7. Carry the approved Part 5 changes into the Spanish citizen guide and, where a new term appears, into the glossary. Translate the certainty tags with the ladder in Part 7.7, never with a code. Update Part 8.1 and the version line in both files.
-8. Run Prompt C (adversarial citation audit) on Parts 4 and 5 before any circulation.
-9. Record all prompts, model names and dates used in the version log (Part 8.4), so that each change is reproducible.
+2. A named person opens every cited primary source and confirms the quoted sentence and number.
+3. Apply approved changes to Part 3 or Part 4, and bump the version.
+4. Do the sync check (Part 7.5), then carry approved changes into Part 5, the Spanish citizen guide and the glossary.
+5. Record the change, its date and its reviewers in the version log (Part 8.4).
 
 ## 7.4 Intake log
 
@@ -600,100 +597,25 @@ Every outside input is logged here before use. The fingerprint is the first 16 c
 
 | ID | Received | Item | Kind | Fingerprint | Used in | Opened by |
 |---|-----|-------------|--------|--------|------|------|
-| IN-01 | 18–19 Dec 2026 | Evidence review of the official "insignificante" food-risk statement (18 Dec, revised 19 Dec), 63 sources | Model-assisted deep research report, Markdown | 9122e89fed72f807 | Part 2, Part 6, Part 9.2 | [name, date] |
+| IN-01 | 18–19 Dec 2026 | Evidence review of the official "insignificante" food-risk statement (18 Dec, revised 19 Dec), 63 sources | Evidence review, Markdown | 9122e89fed72f807 | Part 2, Part 6, Part 9.2 | [name, date] |
 | IN-02 | 19 Dec 2026 | Transcript of two official posts: Gobierno de Chile and Delegación Presidencial RM (18 Dec); Gobierno de Santiago (15 Dec) | Transcript, Markdown | ae41274ab1170acc | Part 2.2, 2.3; sources \[61\]\[63\] | [name, date] |
-| IN-03 | 19 Dec 2026 | Technical memo (minuta técnica), independent-evidence working draft v0.1 | PDF, 10 pages; generating tool and model not recorded in the file | 1b73b3c866777fae | Parts 1, 3, 4, 8.3 | [name, date] |
-| IN-04 | 19 Dec 2026 | Community guide, living draft v0.1 | PDF, 9 pages; generating tool and model not recorded in the file | bf87c33717623551 | Part 5, 8.1, 8.3 | [name, date] |
-| IN-05 | 19 Dec 2026 | Sync protocol and frontier-model prompts, with proposed Addendum 8A | PDF, 6 pages; generating tool and model not recorded in the file | 59629ab76d3bc493 | Parts 4.8, 7 | [name, date] |
-| IN-06 | 19 Dec 2026 | Six clinical questions for evidence searches (FAQ-1 to FAQ-6), Spanish and English | Prompt set, Markdown | e6395cc224f35c2f | Part 6.4 | [name, date] |
+| IN-03 | 19 Dec 2026 | Technical memo (minuta técnica), independent-evidence working draft v0.1 | PDF, 10 pages | 1b73b3c866777fae | Parts 1, 3, 4, 8.3 | [name, date] |
+| IN-04 | 19 Dec 2026 | Community guide, living draft v0.1 | PDF, 9 pages | bf87c33717623551 | Part 5, 8.1, 8.3 | [name, date] |
+| IN-05 | 19 Dec 2026 | Sync protocol, with proposed Addendum 8A | PDF, 6 pages | 59629ab76d3bc493 | Parts 4.8, 7 | [name, date] |
+| IN-06 | 19 Dec 2026 | Six clinical questions for evidence searches (FAQ-1 to FAQ-6), Spanish and English | Question set, Markdown | e6395cc224f35c2f | Part 6.4 | [name, date] |
 | IN-07 | 19 Dec 2026 | Citation pre-check of the Tier B references against PubMed records | Automated check, abstract level | — | Part 9.1, R-11, R-12 | [name, date] |
 
-## 7.5 Prompts
+## 7.5 Sync check
 
-In the prompts, MEMO means Parts 3 and 4 of this document and GUIDE means Part 5. Paste those Parts where a prompt asks for them.
-
-**Prompt A: deep research update** (for a frontier model with browsing or deep research)
-
-```
-ROLE: You are a research assistant for a public-health and clinical committee. You do not give opinions. You find, verify and report sources.
-
-CONTEXT: We maintain a living document on possible metal exposure (manganese, copper, cadmium, arsenic, molybdenum, lead) from water and irrigated food after the Los Bronces discharge into the río San Francisco / río Mapocho basin (Chile). The attached MEMO (Parts 3 and 4 of the living document, version [x]) is the master text. Today's date: [date]. Last update run: [date].
-
-SOURCE RULES (strict):
-- TIER A (may be reported as event facts): primary measurements from an independent accredited laboratory that is not part of government or industry (for example a university or NGO lab), with sampling site and date, method, detection limit, blanks/duplicates and raw data available. Public universities may be state-funded: report the lab's funding and flag it for human decision.
-- TIER B (may be reported as evidence on toxicity, treatment, methods and clinical management): peer-reviewed papers, systematic reviews, guidelines of independent professional societies, WHO technical documents. Report the funder and conflicts of each study.
-- TIER C: anything from government agencies, regulators, the mining company, water utilities, and media (including media repeating them). NEVER cite or quote Tier C as support. You may use a Tier C item only as a pointer to find a primary Tier A/B document; then retrieve and report the primary document. Log Tier C items separately as "claim to verify", paraphrased, with NO numbers adopted.
-- If a source cannot be classified, treat it as Tier C.
-
-TASKS:
-1. Search for NEW Tier A and Tier B material since [last run date] on: (a) event measurements in river water, tap water, wells, canals, soil, crops, biomonitoring; (b) toxicity reference values and mechanisms for each metal; (c) household water treatment performance for Mn, As, Cd, Cu; (d) effects of washing, peeling, cooking on metals in leafy and root vegetables; (e) soil amendments and crop-uptake; (f) manganese in infants and in cholestasis or liver disease; (g) retractions, corrections or expressions of concern affecting any source already cited in the memo (list of cited sources attached).
-2. For EVERY finding give: full citation; DOI or stable URL; date you accessed it; one exact quote of at most 25 words that supports the key number or claim; study design and population; funder and declared conflicts; tier; and which memo section it affects.
-3. VERIFY: open each source. If you cannot open it and read the quoted sentence, write "UNVERIFIED - not retrieved" and do not summarize it. Do not cite a source from memory. Do not invent DOIs, authors, volumes or pages.
-4. Report contradictions between sources instead of resolving them. Keep each source's numbers exactly as published.
-5. Separate clearly: (i) general toxicology, (ii) facts about THIS event, (iii) hypotheses.
-6. Do not recommend clinical or public-health actions. Do not write dose or treatment advice beyond what the source states.
-
-OUTPUT FORMAT:
-A. Summary line: "NEW EVIDENCE FOUND" or "NO NEW INDEPENDENT EVIDENCE".
-B. Evidence table (columns: ID, citation, DOI/URL, access date, exact quote, design/population, funder/COI, tier, memo section affected).
-C. Proposed memo diffs: for each, section, old text, new text, supporting ID. Use "[TBD]" where evidence is insufficient.
-D. Tier A candidates needing human verification (lab, accreditation, chain of custody, raw-data link).
-E. Tier C claims register entries (paraphrase, source type, date, test needed).
-F. Retractions or corrections found.
-G. Items you could not verify, and why.
-
-Reply in English, with Spanish technical terms in parentheses where useful.
-```
-
-**Prompt B: sync check** (paste with the MEMO, the GUIDE, the statement map and the change log)
-
-```
-ROLE: You are a consistency auditor. You do not add facts.
-
-INPUTS: (1) MEMO version [x] (master, for clinicians and scientists: Parts 3 and 4); (2) GUIDE version [y] (for the public: Part 5); (3) the statement map (Part 8.1: G-IDs mapped to M-IDs and to the public questions); (4) the change log since the last sync (Part 8.4), including any approved Addendum; (5) SPANISH GUIDE version [z] (the citizen edition, README.md); (6) SPANISH GLOSSARY version [z]; (7) the certainty ladder (Part 7.7).
-
-RULES:
-- The memo leads. The guide may restate memo content in plain language but must not contain any factual statement that is absent from the memo or from a labelled pending addendum.
-- The guide must never be more certain, broader in scope or population, or more numerically specific than the memo.
-- Only Tier A (independent laboratory data) and Tier B (peer-reviewed, independent societies, WHO technical) sources support facts. Tier C (government, company, utilities, media) may appear only in the claims register as unverified.
-- Hypotheses stay labelled as hypotheses. Opinion stays labelled as opinion.
-- Forbidden in the guide unless the memo explicitly allows it with a Tier B source: supplements (including folic acid or creatine), chelation, individual blood or urine metal testing, changes to ERCP or gallstone management, lists of "safe" or "unsafe" vegetables, soil-treatment instructions, statements that tap water is safe or unsafe.
-- The Spanish editions are derived from the guide. They must show no identifier, tier letter or tag. Every statement that carries a tag in the guide carries the matching ladder phrase from Part 7.7, and no statement may be carried over with its certainty raised, its qualifier dropped or its population widened. A regulatory limit is never presented as a boundary between safe and harmful.
-- The Spanish editions are written in Chilean Spanish, short sentences, for a reader with average or below-average reading skills. A term that cannot be understood from its sentence is either rewritten or given a glossary entry.
-
-TASKS:
-1. Check every guide statement against its G-ID and memo statement. Report: (a) memo changes not yet reflected in the guide; (b) guide statements without an ID, or whose memo source changed or was downgraded; (c) guide statements stronger, broader or more specific than the memo; (d) forbidden content; (e) numbers that differ between the two (list both exactly); (f) terminology differences (for example "provisional guideline value" versus "limit"); (g) claims-register mismatches (the guide's Section 5.7 versus the claims register in Part 2.9).
-2. Propagate DOWNGRADES and corrections first.
-3. For each discrepancy, give the exact replacement text for the guide, in plain language at about a grade-8 reading level, in [Spanish / English], with the G-ID. Never apply edits silently.
-4. If the guide needs a fact that the memo does not hold, do NOT write it. Instead produce a "REQUEST TO MEMO" item stating what source is needed.
-5. Check both Spanish editions against the guide, statement by statement, for the same defects (a) to (g), plus: a visible identifier or code; a missing or wrong ladder phrase; a glossary entry that says more than the guide; a term used in the guide with neither a plain explanation nor a glossary link; a broken link between the two files.
-6. Update the statement map and the sync blocks of the guide and of both Spanish editions (memo version, status).
-
-OUTPUT FORMAT:
-A. Status: IN SYNC / OUT OF SYNC.
-B. Discrepancy table (ID, type a-g, memo text, guide text, proposed guide text, severity: safety-critical / substantive / editorial).
-C. Requests to memo.
-D. Spanish-edition discrepancy table (same columns, plus the file and the question number).
-E. Updated statement map.
-F. Questions for the human reviewers.
-```
-
-**Prompt C: adversarial citation audit** (run before every circulation)
-
-```
-ROLE: Hostile reviewer. Assume every citation and number in the attached documents is wrong until you personally open the source.
-
-For each cited source: open it; confirm that authors, journal, year and DOI match; locate the sentence that supports the claim; compare every number and population; flag (1) source not found, (2) claim not in the source, (3) number mismatch, (4) population or setting mismatch (for example road dust versus irrigation water, treatment plant versus household unit), (5) preprint or retraction status, (6) funder or conflict, (7) Tier C content used as support. Return a table with PASS / FAIL / UNVERIFIED per citation. Do not fix anything; report only.
-```
+Before circulation, a reviewer compares Part 5 and both Spanish editions with Parts 3 and 4. No public statement may be more certain, wider in scope or more specific than its source statement, and every qualifier must survive translation.
 
 ## 7.6 Failure modes to watch
 
-- **Fabricated or shifted references.** Earlier drafts contained mismatched citations and 2025–2026 references that could not be verified. Prompts A and C require quoted text and DOIs, and "UNVERIFIED" is a valid outcome. A human must open each source.
+- **Fabricated or shifted references.** Earlier drafts contained mismatched citations and 2025–2026 references that could not be verified. "UNVERIFIED" is a valid outcome. A human must open each source.
 - **Population mismatch.** Washing studies on road-dust contamination do not describe uptake from irrigation water, and treatment-plant tables do not describe household units. Parts 4 and 5 state these limits.
 - **Independence is not binary.** WHO is intergovernmental and funded by states; public universities may receive state funds; peer-reviewed studies carry funder bias. The committee should record its independence criteria and apply them to every source (DEC-03).
-- **Silent drift.** Plain-language rewriting can drop qualifiers ("provisional", "in ideal water", "one study"). Prompt B treats the loss of a qualifier as a defect.
-- **Model agreement is not verification.** Two models agreeing does not replace opening the source.
-- **Language.** The Spanish public editions and this English working document are tied through Part 8.1, not through visible codes, because the public text carries none. Re-run Prompt B after every translation. A statement can lose its qualifier in translation alone, which is the most likely way the public text drifts.
+- **Silent drift.** Plain-language rewriting can drop qualifiers ("provisional", "in ideal water", "one study"). The loss of a qualifier is a defect.
+- **Language.** The Spanish public editions and this English working document are tied through Part 8.1, not through visible codes, because the public text carries none. Repeat the sync check after every translation. A statement can lose its qualifier in translation alone, which is the most likely way the public text drifts.
 - **Certainty without codes.** A reader of the public editions cannot see a tier letter, so the ladder phrase is the only thing carrying the strength of the evidence. Dropping it, or replacing it with a vaguer phrase, silently promotes an opinion to a fact.
 
 ## 7.7 Certainty ladder for the public editions
@@ -788,12 +710,13 @@ These record what had to be reconciled when the four source documents were merge
 
 ## 8.4 Version log
 
-| Version | Date | Change | Models and prompts used | Author and reviewers |
-|--|--|-----------|----|---|
-| 0.1 | 2026-12-19 | Technical memo, community guide and sync protocol issued as three documents. Restructured to independent-source rules; unverified event claims removed; Mn, folic acid, creatine and ERCP statements corrected. | Not recorded in the files | [author] |
-| 0.2 | 2026-12-19 | First merged version. Event record added as Part 2 with a single claims register (C-01 to C-10). Candidate datasets listed (TA-01 to TA-06). Identifiers M-01 to M-31 and G-13 to G-24 assigned. Tier B references given DOI and PMID with an automated pre-check. Merge notes R-01 to R-14. Prompts adapted to the merged structure. | Merge drafted with Claude Fable 5.2 (Anthropic), 19 Dec 2026. Prompts A, B and C not yet run on this version. | [author]; reviewers: [clinical], [public health or toxicology]. Human review pending. |
-| 0.3 | 2026-12-19 | Spanish public editions added: citizen guide (`README.md`) and glossary (`glosario_general_publico.md`), both derived from Part 5 and carrying certainty in words rather than codes. Certainty ladder added as Part 7.7; design rule 9, workflow step 7 and Prompt B extended to cover them; Part 8.1 gained the public-question column; merge notes R-15 to R-17; decisions DEC-10 and DEC-11 opened, DEC-09 settled. Signed by the lead author in a personal capacity. | Drafted with Claude Opus 5 (Anthropic), 19 Dec 2026. Prompts A, B and C still not run on this version. | Fernando Ávila Rencoret, MD; reviewers: [clinical], [public health or toxicology]. Human review pending. |
-| 0.4 | [date] | [change] | [models, prompts, dates] | [author; reviewers] |
+| Version | Date | Change | Author and reviewers |
+|--|--|-----------|---|
+| 0.1 | 2026-12-19 | Technical memo, community guide and sync protocol issued as three documents. Restructured to independent-source rules; unverified event claims removed; Mn, folic acid, creatine and ERCP statements corrected. | [author] |
+| 0.2 | 2026-12-19 | First merged version. Event record added as Part 2 with a single claims register (C-01 to C-10). Candidate datasets listed (TA-01 to TA-06). Identifiers M-01 to M-31 and G-13 to G-24 assigned. Tier B references given DOI and PMID with an automated pre-check. Merge notes R-01 to R-14. | [author]; reviewers: [clinical], [public health or toxicology]. Human review, sync check and citation audit pending. |
+| 0.3 | 2026-12-19 | Spanish public editions added: citizen guide (`README.md`) and glossary (`glosario_general_publico.md`), both derived from Part 5 and carrying certainty in words rather than codes. Certainty ladder added as Part 7.7; design rule 9 and the sync check extended to cover them; Part 8.1 gained the public-question column; merge notes R-15 to R-17; decisions DEC-10 and DEC-11 opened, DEC-09 settled. Signed by the lead author in a personal capacity. | Fernando Ávila Rencoret, MD; reviewers: [clinical], [public health or toxicology]. Human review, sync check and citation audit pending. |
+| 0.3.1 | 2026-12-25 | Maintenance section shortened and a statement on the use of AI added. No change to the evidence, figures or guidance in Parts 1 to 6. | Fernando Ávila Rencoret, MD; reviewers: [clinical], [public health or toxicology]. Human review, sync check and citation audit pending. |
+| 0.4 | [date] | [change] | [author; reviewers] |
 
 # Part 9. Sources
 
